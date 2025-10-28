@@ -1,0 +1,5 @@
+{
+  "name": "Ability Progress Tracker",
+  "description": "An application for therapists and parents to track therapy goals, progress, and developmental milestones for children receiving speech, OT, PT, and feeding services. Includes features for home practice suggestions and clinician-parent communication.",
+  "requestFramePermissions": []
+}
